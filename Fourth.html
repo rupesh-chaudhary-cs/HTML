@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form>
+        <h1>Student Details</h1><br>
+        <h3>Enter your name</h3>
+        <input type="text" placeholder="Enter Name"/>
+        <h3>Enter your phone number</h3>
+        <input type="tel" placeholder="Enter phonenumber"/>
+        <h3>Enter your email</h3>
+        <input type="email" placeholder="Enter your email"/>
+        <h2>Select Your Class</h2>
+        <label for="id1">
+            <input type="radio" value="class IX" name="class" id="id1">Class IX
+        </label><br>
+        <label for="id2">
+            <input type="radio" value="class X" name="class" id="id2">Class X
+        </label><br>
+        <label for="id3">
+            <input type="radio" value="class XI" name="class" id="id3">Class XI
+        </label><br>
+        <label for="id4">
+            <input type="radio" value="class XII" name="class" id="id4">Class XII
+        </label><br>
+        <h2>Select your favourite subject</h2>
+        <label for="id1">
+            <input type="checkbox" value="physics" name="subject" id="id1">physics
+        </label><br>
+        <label for="id2">
+            <input type="checkbox" value="chemistry" name="subject" id="id2">chemistry
+        </label><br>
+        <label for="id3">
+            <input type="checkbox" value="mathemaics" name="subject" id="id3">mathematics
+        </label><br>
+        <label for="id4">
+            <input type="checkbox" value="computer science" name="subject" id="id4">computer science
+        </label><br>
+        <h2>Select Your City</h2>
+        <select id="City" name="city">
+            <option value="Delhi">Delhi</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Noida">Noida</option>
+            <option value="Gurugram">Gurugram</option>
+        </select>
+        <br><br>
+        <textarea id="feedback" name="feedback" placeholder="Enter your feedback" cols="100" rows="30"></textarea>
+        <button id="submitbutton">Submit</button>
+    </form>
+</body>
+</html>
